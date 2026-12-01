@@ -79,7 +79,7 @@
     "@types/react-dom": "^16.9.5",
     "apollo": "^2.25.0",
     "apollo-mocked-provider": "^3.0.2",
-    "artillery": "^2.0.27",
+    "artillery": "^2.0.34",
     "eslint": "^9.39.1",
     "eslint-config-prettier": "^6.10.0",
     "eslint-plugin-jest": "^23.8.2",
